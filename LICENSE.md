@@ -11,7 +11,8 @@ states of intelligence and empowered by God’s free will.
 
 ## License for Cosmic Universalism Framework
 
-© 2025 Cosmic Universalism/Framework  
+© 2025–2027 William Maddock (Cosmic Universalism/Framework)
+
 **Cosmic Universalism Computational Intelligence Initiative — Founder: William Maddock**
 
 This work is licensed under the [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License](https://creativecommons.org/licenses/by-nc-sa/4.0/).
