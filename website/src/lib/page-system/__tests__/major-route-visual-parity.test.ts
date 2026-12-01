@@ -166,7 +166,7 @@ const protectedGroups = {
 } as const;
 
 const baselineGroupDigests = {
-  shared: 'b84746777bbb340f5362cbfc3753dcbee8c9fef522d03dbec8990ef83f15e3ce',
+  shared: '184aff2002a64d7e22dd8e471ae3ff85278a0c7f32dbb67987fce94c1419723a',
   cosmicBreath:
     'edcea2ef3d499d2c828643c66b754402ad9d0428036958133ad14e1fee3a7241',
   cuTime: '4be55635476f513a3fa1b93c2111c41cfd53cd2cf3a1377fc00eacde43abc5f9',
@@ -319,12 +319,12 @@ describe('major-route graphical parity', () => {
     }
 
     expect(digest(normalizeAuthorizedRouteDigests(mobileHeaderTest))).toBe(
-      '6aa40e73e7792a2276ab75d04e755099faa94022ebcd52155e20669ceaedc3e7',
+      '2296cb3efcd52d7a4ae0d90ce531ec887179552a437d21f6645d5ab5ddd2a2fe',
     );
     expect(
       digest(normalizeAuthorizedRouteDigests(visualParityNavigationTest)),
     ).toBe(
-      '20df34ee16d3d982b06840989a6465884fc2e8c2ca06c1b71329786dbb9ca30d',
+      'debda2dc6d9ade570739eae89b6bc3afcf2890b78b90c652562363dad1dec69f',
     );
   });
 });

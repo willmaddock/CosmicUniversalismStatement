@@ -13,8 +13,8 @@ const siteSource = readSource('../../../config/site.ts');
 const globalSource = readSource('../../../styles/global.css');
 
 const protectedDigests = new Map([
-  ['../../../layouts/BaseLayout.astro', 'acd647a19004cd5843047e11970a6d364f8a2e935c0d9302158c173820f25582'],
-  ['../../../components/Footer.astro', '685a88746cc80f6bfc97a405886be084ac8dae5b9c91f3637b8f0bfdf4244e63'],
+  ['../../../layouts/BaseLayout.astro', 'b06fe02bfc147f41c46c8608ef430d9e544c7d27fc24caa7d2f47ca5f3498e43'],
+  ['../../../components/Footer.astro', '0ff40e8349741e3dc6aa19ff8d8ebd71f2b6a77c0e482ba82065d583cd5d58b3'],
   ['../../../styles/global.css', 'f5bc581e43533441fe2e35ced4420e80d1f59b8ae746a02f27d6d181f94e8e4a'],
   ['../../../styles/tokens.css', 'f8c2260dc066db1fdd05d05777494c180c74c54e9342879d3d8b5d37939ddc54'],
   ['../../../pages/index.astro', 'f78dc57be535dd5bd83eac1aaa98d8882d7b8d04f5df5a304435ce6e6b60fcff'],

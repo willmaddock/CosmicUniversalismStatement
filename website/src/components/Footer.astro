@@ -7,7 +7,7 @@ import {
 } from '../config/site';
 
 const currentPathname = Astro.url.pathname;
-const currentYear = new Date().getUTCFullYear();
+const currentYear = Math.max(2027, new Date().getUTCFullYear());
 ---
 
 <footer class="site-footer">

@@ -1,5 +1,7 @@
 # 🌌 Cosmic Universalism Framework
 
+**Founder and Owner:** William Maddock | [Licensing Guide](LICENSING.md)
+
 <p align="center">
   <img src="media/Cosmic_Breath_12_5s.gif"
        alt="Cosmic Breath Animation"
@@ -53,7 +55,7 @@ Replacing v3.0.0, v3.0.1 introduces a **divine interface** with themes, smoother
 
 **Get Started**: Download for offline use or try the live demo to unlock the universe’s secrets! 🌠
 
-**Current Date and Time**: 07:46 PM MDT, Friday, June 6, 2025
+**Historical example timestamp (June 6, 2025; not the current date)**: 07:46 PM MDT, Friday, June 6, 2025
 
 ---
 
@@ -723,7 +725,7 @@ This framework is licensed under the
 [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License](https://creativecommons.org/licenses/by-nc-sa/4.0/).
 
 > 🔒 This license applies only to the **conceptual content, documentation, and statements**.  
-> 💻 **Source code** is separately licensed under the MIT License (see [`LICENSE`](LICENSE.md).
+> 💻 **Source code** is separately licensed under the MIT License (see [`LICENSE`](LICENSE)). The framework license is in [`LICENSE.md`](LICENSE.md); see also [`LICENSING.md`](LICENSING.md).
  
 ---
 
