@@ -233,7 +233,7 @@ describe('Cosmic Breath empirical science', () => {
       'contentApprovalStatus',
       'sourceProvenance',
       'CB-TOM-CONTENT-1.0.manifest.json',
-      '5eab61c46e1922cdbd52be9c128e2b18a29b6540fdec91a840e3801c580b12be',
+      '9c16bc2b5bd2a60abb8262a155e7cfe361eec8f8f5a3c028f665ec80ad76a7e3',
       'dcc34d5b7d9e32afb8d0cb97b029a12e0025959095a21b4168d59aff575da825',
       '/Users/cosmos/',
       'website/src/',

@@ -3,7 +3,7 @@
   "authorityVersion": "1.0",
   "canonicalStatus": "owner-approved-canonical",
   "digestAlgorithm": "SHA-256",
-  "canonicalDigest": "5eab61c46e1922cdbd52be9c128e2b18a29b6540fdec91a840e3801c580b12be",
+  "canonicalDigest": "9c16bc2b5bd2a60abb8262a155e7cfe361eec8f8f5a3c028f665ec80ad76a7e3",
   "digestScope": "website/src/data/cosmic-breath/CB-TOM-CONTENT-1.0.json",
   "recordCount": 51,
   "expansionRecordCount": 26,

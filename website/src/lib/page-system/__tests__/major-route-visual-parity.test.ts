@@ -168,13 +168,13 @@ const protectedGroups = {
 const baselineGroupDigests = {
   shared: '184aff2002a64d7e22dd8e471ae3ff85278a0c7f32dbb67987fce94c1419723a',
   cosmicBreath:
-    'edcea2ef3d499d2c828643c66b754402ad9d0428036958133ad14e1fee3a7241',
+    '9fd7410d9b791e196f574461d736515f8f7f5fc7524ae6f915698081a87359f5',
   cuTime: '4be55635476f513a3fa1b93c2111c41cfd53cd2cf3a1377fc00eacde43abc5f9',
   cucii: 'f4f304e7b7936103dfd2e9ef7039be5107329637da879a21fde5d4cfa9cb4b9a',
   research:
     '3410657a8a1208b7e71668327245b87e05fc0915e5977d9925c71f0e60ac71d0',
   existingTests:
-    'c7f82b7020c47deb94e6855347998ed1ecdfe47c1c2695aa82368b4fa7d42111',
+    'b4a1b28499a6468c205604f10699458ee63924b8510131746460adb5a0af2be9',
 } as const;
 
 describe('major-route graphical parity', () => {

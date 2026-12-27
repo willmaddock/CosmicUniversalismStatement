@@ -123,10 +123,10 @@ describe('CB-TOM-CONTENT-1.0 companion content authority', () => {
   it('preserves representative tetration and ordinary-power strings exactly', () => {
     expect(getTomContentById('expansion-sub-ztom').exactQuantumStateDisplay).toBe('2↑↑65,536');
     expect(getTomContentById('expansion-sub-ytom').exactQuantumStateDisplay).toBe('2↑↑40');
-    expect(getTomContentById('expansion-sub-etom').exactQuantumStateDisplay).toBe('2↑↑4');
-    expect(getTomContentById('compression-btom').exactQuantumStateDisplay).toBe('2² = 4');
-    expect(getTomContentById('compression-ctom').exactQuantumStateDisplay).toBe('2⁴ = 16');
-    expect(getTomContentById('compression-dtom').exactQuantumStateDisplay).toBe('2¹⁶ = 65,536');
+    expect(getTomContentById('expansion-sub-etom').exactQuantumStateDisplay).toBe('2↑↑5');
+    expect(getTomContentById('compression-btom').exactQuantumStateDisplay).toBe('2↑↑2 = 4');
+    expect(getTomContentById('compression-ctom').exactQuantumStateDisplay).toBe('2↑↑3 = 16');
+    expect(getTomContentById('compression-dtom').exactQuantumStateDisplay).toBe('2↑↑4 = 65,536');
   });
 
   it('preserves representative duration strings exactly', () => {
@@ -414,7 +414,7 @@ describe('CB-TOM-CONTENT-1.0 companion content authority', () => {
     });
     expect(() => parseTransitionContentRecord({
       transitionId: 'transition-atom-to-btom',
-      exactQuantumStateDisplay: '2¹ = 2',
+      exactQuantumStateDisplay: '2↑↑1 = 2',
       contentApprovalStatus: 'draft',
     })).toThrow(/must not contain "exactQuantumStateDisplay"/);
     expect(() => parseTransitionContentRecord({
@@ -435,7 +435,7 @@ describe('CB-TOM-CONTENT-1.0 companion content authority', () => {
       authorityVersion: '1.0',
       canonicalStatus: 'owner-approved-canonical',
       digestAlgorithm: 'SHA-256',
-      canonicalDigest: '5eab61c46e1922cdbd52be9c128e2b18a29b6540fdec91a840e3801c580b12be',
+      canonicalDigest: '9c16bc2b5bd2a60abb8262a155e7cfe361eec8f8f5a3c028f665ec80ad76a7e3',
       digestScope: 'website/src/data/cosmic-breath/CB-TOM-CONTENT-1.0.json',
       recordCount: 51,
       expansionRecordCount: 26,
